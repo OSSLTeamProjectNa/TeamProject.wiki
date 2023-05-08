@@ -10,7 +10,7 @@
 **0. [Home](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)**
 
 
-#**1. 서비스**
+**1. 서비스**
 - [서비스 상세]
 - [사용 가이드]
 - [기술 상세]
@@ -22,6 +22,7 @@
 - [개발일지]
 - [프로젝트 참여자]
 
+#추가
 
 **Who Are We**
 1. 나찬미 ([chanmi4983](https://github.com/chanmi4983))

@@ -22,7 +22,6 @@
 - [개발일지]
 - [프로젝트 참여자]
 
-#추가
 
 **Who Are We**
 1. 나찬미 ([chanmi4983](https://github.com/chanmi4983))

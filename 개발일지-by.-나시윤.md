@@ -1,7 +1,7 @@
 
 ***
 
-## 개발일지 1 (2023년 05월 8일)
+## [개발일지 1 (2023년 05월 08일)](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%231---a-%7C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 
 > 프로젝트 기획
 

@@ -11,7 +11,7 @@
 
 
 **1. 서비스**
-- [서비스 상세]
+- [서비스 상세](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)**
 - [사용 가이드]
 - [기술 상세]
 

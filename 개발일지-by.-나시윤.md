@@ -5,7 +5,7 @@
 
 > [프로젝트 기획](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-1A-%7C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
 
-> 깃허브 생성
+> [깃허브 생성](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-1B-%7C-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%83%9D%EC%84%B1)
 
 
 ***

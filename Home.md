@@ -5,12 +5,12 @@
 **매일매일 추억쌓기**: 다이어리 서비스
 
 
-# 목차
+### # 목차
 
 **0. [Home](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)**
 
 
-**1. 서비스**
+## **1. 서비스**
 - [서비스 상세]
 - [사용 가이드]
 - [기술 상세]

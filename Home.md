@@ -2,10 +2,10 @@
 
 ![maple-leaf-g3d4e94a64_1920](https://user-images.githubusercontent.com/102154392/236850086-fecf1d1f-21c9-455c-a3a9-8f99dc827250.jpg)
 
-**매일매일 추억쌓기**: 다이어리 서비스
+### **매일매일 추억쌓기**: 다이어리 서비스
 
 
-### # 목차
+## 목차
 
 **0. [Home](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)**
 
@@ -40,15 +40,15 @@ C 언어로 작성된 일기장 프로그램입니다.
 종료: 프로그램을 종료합니다.
 
 
-**2. 디자인**
+## **2. 디자인**
 - [UI]
 
-**3. 협업**
+## **3. 협업**
 - [[개발일지 - 나시윤]](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-by.-%EB%82%98%EC%8B%9C%EC%9C%A4)
 - [개발일지 - 나찬미]
 
 
-**Who Are We**
+## **Who Are We**
 1. 나찬미 ([chanmi4983](https://github.com/chanmi4983))
 2. 나시윤 ([SiyunNa](https://github.com/SiyunNa))
 

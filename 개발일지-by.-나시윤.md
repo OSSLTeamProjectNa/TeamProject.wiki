@@ -14,7 +14,7 @@
 
 > [로컬 깃과 연결](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-2A-%7C-%EB%A1%9C%EC%BB%AC-%EA%B9%83%EA%B3%BC-%EC%97%B0%EA%B2%B0)
 
-> 구조체를 담을 헤더 파일 생성 및 구조체 생성
+> [구조체를 담을 헤더 파일 생성 및 구조체 생성](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-2B-%7C-%EA%B5%AC%EC%A1%B0%EC%B2%B4%EB%A5%BC-%EB%8B%B4%EC%9D%84-%ED%97%A4%EB%8D%94-%ED%8C%8C%EC%9D%BC-%EC%83%9D%EC%84%B1-%EB%B0%8F-%EA%B5%AC%EC%A1%B0%EC%B2%B4-%EC%83%9D%EC%84%B1)
 
 ***
 

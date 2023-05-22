@@ -19,7 +19,7 @@
 - [UI]
 
 **3. 협업**
-- [개발일지 - 나시윤]
+- [[개발일지 - 나시윤]](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-by.-%EB%82%98%EC%8B%9C%EC%9C%A4)
 - [개발일지 - 나찬미]
 
 

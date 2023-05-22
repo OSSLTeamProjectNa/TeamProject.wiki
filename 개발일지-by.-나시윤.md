@@ -12,7 +12,7 @@
 
 ## 개발일지 2 (2023년 05월 15일)
 
-> 로컬 깃과 연결
+> [로컬 깃과 연결](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-2A-%7C-%EB%A1%9C%EC%BB%AC-%EA%B9%83%EA%B3%BC-%EC%97%B0%EA%B2%B0)
 
 > 구조체를 담을 헤더 파일 생성 및 구조체 생성
 

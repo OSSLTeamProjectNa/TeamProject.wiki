@@ -1,6 +1,7 @@
 # 📝매일매일 일기장 WIKI
 
-## 🏠 HOME
+## [🏠 HOME](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)
+
 
 <details>
 <summary> 📃 서비스</summary>

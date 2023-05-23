@@ -2,7 +2,7 @@
 
 ![maple-leaf-g3d4e94a64_1920](https://user-images.githubusercontent.com/102154392/236850086-fecf1d1f-21c9-455c-a3a9-8f99dc827250.jpg)
 
-### **매일매일 추억쌓기**: 다이어리 서비스
+### 💡 **매일매일 추억쌓기**: 다이어리 서비스 WIKI
 
 
 ## 👍 서비스

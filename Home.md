@@ -12,7 +12,7 @@
 
 ## **1. 서비스**
 - [기능 설명]()
-- [사용된 함수 설명]()
+- [사용된 함수 설명](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EC%82%AC%EC%9A%A9%EB%90%9C-%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)
 - 사용 가이드
 - 기술 상세
 

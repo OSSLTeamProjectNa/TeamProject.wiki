@@ -1,9 +1,6 @@
-당신의 추억을 쉽고 빠르게 더 소중하게 만들어 드립니다.
-
-![maple-leaf-g3d4e94a64_1920](https://user-images.githubusercontent.com/102154392/236850086-fecf1d1f-21c9-455c-a3a9-8f99dc827250.jpg)
 
 # 💡 **매일매일 추억쌓기**: 다이어리 서비스 WIKI
-
+> 당신의 추억을 쉽고 빠르게 더 소중하게 만들어 드립니다.
 
 ## 👍 서비스
 - [기능 설명](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)

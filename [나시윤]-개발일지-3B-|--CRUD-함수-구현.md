@@ -2,7 +2,7 @@
 
 CRUD 함수들을 위한 헤더 파일과 c파일을 생성하고, 컴파일링 (gcc -c)를 통해 object 파일을 생성하여 main 함수에서 불러와 사용 가능하게끔 추가하였습니다.
 
-### 2) CRUD 함수 및 관련 함수 구현 - readDiary(), addDiary(), updateDiary(), deleteDiary(), selectNum(), listDiary()
+### 2) CRUD 함수 및 관련 함수 구현
 
 > [diaryCRUD.h](https://github.com/OSSLTeamProjectNa/TeamProject/blob/main/diaryCRUD.h)
 

@@ -5,11 +5,6 @@
 ### **매일매일 추억쌓기**: 다이어리 서비스
 
 
-## 📃 목차
-
-**0. [Home](https://github.com/OSSLTeamProjectNa/TeamProject/wiki)**
-
-
 ## 👍 서비스
 - [기능 설명](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 - [사용된 함수 설명](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EC%82%AC%EC%9A%A9%EB%90%9C-%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)

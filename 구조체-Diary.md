@@ -1,4 +1,3 @@
-# 구조체 Diary
 
 ![image](https://github.com/OSSLTeamProjectNa/TeamProject/assets/130374119/ea9886dc-8576-4610-be7f-34948a266833)
 

@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary> 🧑‍🤝‍🧑  협업</summary>
+<summary> 🧑‍🤝‍🧑  개발일지</summary>
 <div markdown="2">
 
 - [개발일지 - 나시윤](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-by.-%EB%82%98%EC%8B%9C%EC%9C%A4)

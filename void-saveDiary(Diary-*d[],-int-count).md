@@ -4,7 +4,7 @@
 
 ![image](https://github.com/OSSLTeamProjectNa/TeamProject/assets/130374119/8b232177-bcaf-4968-a897-94e34cc44850)
 
-저장되는 순서는
+위의 "diary.txt"의 사진처럼 일기의 정보가 저장되는 순서는
 
 년도 월 일 북마크여부 날씨정수 비밀번호
 

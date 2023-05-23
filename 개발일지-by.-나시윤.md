@@ -21,9 +21,9 @@
 
 ## 개발일지 3 (2023년 05월 16일)
 
-> 메뉴의 번호를 입력 받는 함수 - selectMenu()
+> [메뉴의 번호를 입력 받는 함수 - selectMenu()](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-3A-%7C-%EB%A9%94%EB%89%B4%EC%9D%98-%EB%B2%88%ED%98%B8%EB%A5%BC-%EC%9E%85%EB%A0%A5-%EB%B0%9B%EB%8A%94-%ED%95%A8%EC%88%98-selectMenu())
 
-> 1~4번 메뉴 | CRUD 함수들을 위한 헤더파일과 함수 구현 - readDiary(), addDiary(), updateDiary(), deleteDiary(), selectNum(), listDiary()
+> [1~4번 메뉴 | CRUD 함수들을 위한 헤더파일과 함수 구현 - readDiary(), addDiary(), updateDiary(), deleteDiary(), selectNum(), listDiary()](https://github.com/OSSLTeamProjectNa/TeamProject/wiki/%5B%EB%82%98%EC%8B%9C%EC%9C%A4%5D-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80-3B-%7C--CRUD-%ED%95%A8%EC%88%98-%EA%B5%AC%ED%98%84)
 
 ***
 

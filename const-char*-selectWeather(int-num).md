@@ -1,4 +1,3 @@
-# const char* selectWeather(int num)
 
 ![image](https://github.com/OSSLTeamProjectNa/TeamProject/assets/130374119/85baf353-2532-434b-9721-b9c1e442efbc)
 
